@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <title>הזנת קוד</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      direction: rtl;
+      background-color: #f5f5f5;
+      padding-top: 100px;
+    }
+    input {
+      padding: 10px;
+      font-size: 18px;
+      width: 200px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+    #message {
+      margin-top: 30px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>הכניסו קוד 🔐</h1>
+
+  <input type="text" id="codeInput" placeholder="הקלידו כאן">
+  <br>
+  <button onclick="checkCode()">בדיקה</button>
+
+  <div id="message"></div>
+
+  <script>
+    function checkCode() {
+      var code = document.getElementById("codeInput").value;
+      var message = document.getElementById("message");
+
+      if (code === "711207") {
+        message.innerHTML = "יפה חמודים שלי, אני מתגעגעת אליכם ❤️<br><br>החלק הבא של המתכון נמצא אצל שוב נולדה ילדה 👶<br><br>ואל תשכחו להוסיף ירקות לכל ארוחה 🥗";
+      } else {
+        message.innerHTML = "❌ תנסו שוב";
+      }
+    }
+  </script>
+
+</body>
+</html>
